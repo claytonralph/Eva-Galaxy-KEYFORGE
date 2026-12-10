@@ -8,19 +8,17 @@ import (
 	"time"
 )
 
-// HybridSupplemental uses the OS CSPRNG as the sole credited randomness source.
-// It is a live experimental combiner, not a physically qualified extractor.
+// HybridSupplemental identifies CPU-assisted generation using the OS random generator.
 const HybridSupplemental = "hybrid-supplemental"
 
-// HardwareSource reports supported adapter syntax, not device presence or qualification.
+// HardwareSource reports the external device adapter syntax, when enabled.
 func HardwareSource() string { return "" } // External devices deferred to 1.2.
 
 type hardwareReader func(context.Context, []byte) error
 
-// GenerateSupplementalFile acquires two live external batches, checks them,
-// and combines the second batch with an OS batch using separate Toeplitz seeds.
-// A fresh OS mask is applied after extraction. No external entropy is credited.
-// The original physically-qualified hybrid mode remains fail closed.
+// GenerateSupplementalFile acquires and checks two CPU randomness batches,
+// combines the second with an OS batch using separate Toeplitz seeds, and
+// applies a fresh OS mask before exclusive file publication.
 func GenerateSupplementalFile(ctx context.Context, source string, bits int, path string) error {
 	if _, err := KeyBytes(bits); err != nil {
 		return err

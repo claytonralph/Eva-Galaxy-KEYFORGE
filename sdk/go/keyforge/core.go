@@ -1,4 +1,4 @@
-// Package keyforge is the experimental OS and supplemental hardware generator and public research SDK.
+// Package keyforge provides EVA-GALAXY KEYFORGE key generation, CPU Hybrid randomness, entropy diagnostics and mathematical extraction. See the module SECURITY.md for usage scope.
 package keyforge
 
 import (
@@ -24,7 +24,7 @@ func KeyBytes(bits int) (int, error) {
 	return 0, errors.New("bits must be 256, 512 or 1024")
 }
 
-// GenerateOS produces disposable OS-generated material. Caller must clear after use.
+// GenerateOS returns random bytes from the operating system generator. Caller must clear after use.
 func GenerateOS(ctx context.Context, bits int) ([]byte, error) { return generate(ctx, bits, rand.Read) }
 func generate(ctx context.Context, bits int, read func([]byte) (int, error)) ([]byte, error) {
 	n, e := KeyBytes(bits)

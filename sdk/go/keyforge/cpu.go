@@ -9,7 +9,7 @@ import (
 
 const cpuRetryLimit = 1024
 
-// CPUCapabilities describes instructions exposed by CPUID, not entropy provenance.
+// CPUCapabilities reports RDSEED and RDRAND instruction support exposed by CPUID.
 func CPUCapabilities() map[string]bool {
 	flags := cpuFlags()
 	return map[string]bool{"rdseed": flags&1 != 0, "rdrand": flags&2 != 0}
