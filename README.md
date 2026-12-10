@@ -6,7 +6,9 @@
 
 [![Licence: Apache 2.0](https://img.shields.io/badge/Licence-Apache%202.0-blue.svg)](LICENSE) [![Version: 1.0](https://img.shields.io/badge/Version-1.0%20Experimental-blue.svg)](https://github.com/claytonralph/Eva-Galaxy-KEYFORGE/releases) [![VTM Labs](https://img.shields.io/badge/VTM-Labs-172b48.svg)](https://vtmlabs.top/)
 
-[Releases](https://github.com/claytonralph/Eva-Galaxy-KEYFORGE/releases) · [User guide](USER-GUIDE.md) · [SDK](SDK-START-HERE.md) · [Security](SECURITY.md) · [EVA-GALAXY](https://github.com/claytonralph/Eva-Galaxy) · [Support VTM Labs](#support-vtm-labs)
+[![Go Reference](https://pkg.go.dev/badge/github.com/claytonralph/Eva-Galaxy-KEYFORGE/sdk/go/keyforge.svg)](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-KEYFORGE/sdk/go/keyforge) [![PyPI](https://img.shields.io/pypi/v/eva-genesis-keyforge?label=PyPI)](https://pypi.org/project/eva-genesis-keyforge/1.0.0rc2/)
+
+[Downloads](https://github.com/claytonralph/Eva-Galaxy-KEYFORGE/releases/tag/v1.0.0-experimental) · [Go SDK](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-KEYFORGE/sdk/go/keyforge) · [Python SDK](https://pypi.org/project/eva-genesis-keyforge/1.0.0rc2/) · [User guide](USER-GUIDE.md) · [SDK](SDK-START-HERE.md) · [Security](SECURITY.md) · [EVA-GALAXY](https://github.com/claytonralph/Eva-Galaxy) · [Support VTM Labs](#support-vtm-labs)
 
 KEYFORGE creates local binary files using Standard (OS CSPRNG) or CPU Hybrid (OS plus RDSEED or RDRAND). The desktop includes source diagnostics, batch monitoring, joint extraction and AXIOM resource calculations using built-in public samples.
 
@@ -32,7 +34,31 @@ External USB/serial RNG acquisition is deferred to 1.2 and rejected by the 1.0 e
 ## Developer resources
 [User guide](USER-GUIDE.md) | [SDK](SDK-START-HERE.md) | [Build](docs/BUILD.md) | [Qualification](docs/QUALIFICATION.md)
 
-Go module: `github.com/claytonralph/Eva-Galaxy-KEYFORGE/sdk/go` (tag `sdk/go/v1.0.0-experimental` at publication). Python package: `eva-genesis-keyforge` 1.0.0rc2, CPython 3.13, offline platform-specific wheels. The root engine handshake remains `0.12.0-experimental`.
+The KEYFORGE SDKs are available through the official Go and Python package registries.
+
+| Distribution | Published version | Link |
+| --- | --- | --- |
+| Desktop and CLI | 1.0 Experimental | [GitHub releases](https://github.com/claytonralph/Eva-Galaxy-KEYFORGE/releases/tag/v1.0.0-experimental) |
+| Go SDK | `v1.0.0-experimental` | [Go package documentation](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-KEYFORGE/sdk/go/keyforge) |
+| Python SDK | `1.0.0rc2` | [PyPI package](https://pypi.org/project/eva-genesis-keyforge/1.0.0rc2/) |
+
+### Go SDK
+
+Go 1.26.11 or newer. Run in your Go module:
+
+```sh
+go get github.com/claytonralph/Eva-Galaxy-KEYFORGE/sdk/go/keyforge@v1.0.0-experimental
+```
+
+### Python SDK
+
+CPython 3.13; Windows x64 and Linux x64 (glibc 2.41 or newer).
+
+```sh
+python -m pip install --pre eva-genesis-keyforge==1.0.0rc2
+```
+
+The root engine handshake remains `0.12.0-experimental`.
 
 Apache 2.0 first-party licensing was approved by the owner. Third-party terms remain applicable. This CPU Hybrid integration candidate is not the earlier reviewed OS-only release; its exact new binaries still require native qualification and independent confirmation. No production keys or real secrets.
 
