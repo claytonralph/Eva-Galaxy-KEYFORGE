@@ -1,0 +1,1 @@
+This separate example module is intended for the approved public tag. During private qualification use the local file proxy described in the Director evidence. Do not attempt a public fetch before authorisation.

@@ -1,0 +1,11 @@
+EVA-GALAXY KEYFORGE | Prototype 1.0 Experimental
+VTM Labs | Research Director: Dr. Ralph Clayton
+Proposed first-party copyright: 2026 VTM Labs.
+
+The intended first-party software licence for an owner-authorised public
+release is Apache License 2.0 (LICENSE). This prepublication preparation does
+not itself grant rights or authorise distribution. Confirm the rights to all
+first-party source, documentation, fixtures and supplied branding artwork.
+Third-party material, bundled Go runtime, Python, PyInstaller, Tcl/Tk, system
+libraries and dependency sources retain their own upstream licence terms.
+See third-party-notices/ and docs/REDISTRIBUTION.md for the distribution record.

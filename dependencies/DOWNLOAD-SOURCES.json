@@ -1,0 +1,86 @@
+﻿[
+    {
+        "path":  "go/go1.26.11.linux-amd64.tar.gz",
+        "url":  "https://go.dev/dl/go1.26.11.linux-amd64.tar.gz",
+        "source":  "https://go.dev/dl/",
+        "sha256":  "9849f4e04ee35303714e34fbc3ac8ab44ea3e448a95aa182f91e3b9b79c710ec",
+        "bytes":  66999944
+    },
+    {
+        "path":  "go/go1.26.11.windows-amd64.zip",
+        "url":  "https://go.dev/dl/go1.26.11.windows-amd64.zip",
+        "source":  "https://go.dev/dl/",
+        "sha256":  "71ae086f0137e665f855a811cc119152b6a783e0bbc1b906e709f46d80141eb0",
+        "bytes":  75074581
+    },
+    {
+        "path":  "python/python-3.13.17-amd64.exe",
+        "url":  "https://www.python.org/ftp/python/3.13.17/python-3.13.17-amd64.exe",
+        "source":  "https://www.python.org/downloads/release/python-31317/",
+        "sha256":  "5da012101ba2e17113a9a1cd901e9ce1441086f2b7ecb5de06ec94163899a190",
+        "bytes":  29941280
+    },
+    {
+        "path":  "wheels-linux/pyinstaller-6.22.3-py3-none-manylinux2014_x86_64.whl",
+        "url":  "https://files.pythonhosted.org/packages/7b/b6/dd21d61fc5e25377be24eabf13e99e4e46548a5abe2bf7b15d8b3d9cc74a/pyinstaller-6.22.3-py3-none-manylinux2014_x86_64.whl",
+        "source":  "https://pypi.org/pypi/pyinstaller/6.22.3/json",
+        "sha256":  "451a4ae14b719365bf1a2f0a99dae7b3463060061c3a394c70d5264cfb439528",
+        "bytes":  764974
+    },
+    {
+        "path":  "wheels-windows/pyinstaller-6.22.3-py3-none-win_amd64.whl",
+        "url":  "https://files.pythonhosted.org/packages/24/83/c5422204772a27aef643280fdc887b7ef55679989096b21dceb1b9625fc4/pyinstaller-6.22.3-py3-none-win_amd64.whl",
+        "source":  "https://pypi.org/pypi/pyinstaller/6.22.3/json",
+        "sha256":  "500bd58c7bf7e584a8435adccbd763a0b918d5c12b08d74ff50fd79b2915458b",
+        "bytes":  1454907
+    },
+    {
+        "path":  "wheels-common/pyinstaller_hooks_contrib-2026.9-py3-none-any.whl",
+        "url":  "https://files.pythonhosted.org/packages/93/fe/ded0e20de0580257d97dbabb4db7ab4d96ad8ade7d41149e66308057cf52/pyinstaller_hooks_contrib-2026.9-py3-none-any.whl",
+        "source":  "https://pypi.org/pypi/pyinstaller-hooks-contrib/2026.9/json",
+        "sha256":  "fb3e67dd64122561724c48ad0366ac9e8c16e638b63bf7d85de03bf3fdbf06c3",
+        "bytes":  462931
+    },
+    {
+        "path":  "wheels-common/altgraph-0.17.4-py2.py3-none-any.whl",
+        "url":  "https://files.pythonhosted.org/packages/4d/3f/3bc3f1d83f6e4a7fcb834d3720544ca597590425be5ba9db032b2bf322a2/altgraph-0.17.4-py2.py3-none-any.whl",
+        "source":  "https://pypi.org/pypi/altgraph/0.17.4/json",
+        "sha256":  "642743b4750de17e655e6711601b077bc6598dbfa3ba5fa2b2a35ce12b508dff",
+        "bytes":  21212
+    },
+    {
+        "path":  "wheels-common/packaging-25.0-py3-none-any.whl",
+        "url":  "https://files.pythonhosted.org/packages/20/12/38679034af332785aac8774540895e234f4d07f7545804097de4b666afd8/packaging-25.0-py3-none-any.whl",
+        "source":  "https://pypi.org/pypi/packaging/25.0/json",
+        "sha256":  "29572ef2b1f17581046b3a2227d5c611fb25ec70ca1ba8554b24b0e69331a484",
+        "bytes":  66469
+    },
+    {
+        "path":  "wheels-common/setuptools-80.9.0-py3-none-any.whl",
+        "url":  "https://files.pythonhosted.org/packages/a3/dc/17031897dae0efacfea57dfd3a82fdd2a2aeb58e0ff71b77b87e44edc772/setuptools-80.9.0-py3-none-any.whl",
+        "source":  "https://pypi.org/pypi/setuptools/80.9.0/json",
+        "sha256":  "062d34222ad13e0cc312a4c02d73f059e86a4acbfbdea8f8f76b28c99f306922",
+        "bytes":  1201486
+    },
+    {
+        "path":  "wheels-windows/pefile-2024.8.26-py3-none-any.whl",
+        "url":  "https://files.pythonhosted.org/packages/54/16/12b82f791c7f50ddec566873d5bdd245baa1491bac11d15ffb98aecc8f8b/pefile-2024.8.26-py3-none-any.whl",
+        "source":  "https://pypi.org/pypi/pefile/2024.8.26/json",
+        "sha256":  "76f8b485dcd3b1bb8166f1128d395fa3d87af26360c2358fb75b80019b957c6f",
+        "bytes":  74766
+    },
+    {
+        "path":  "wheels-windows/pywin32_ctypes-0.2.3-py3-none-any.whl",
+        "url":  "https://files.pythonhosted.org/packages/de/3d/8161f7711c017e01ac9f008dfddd9410dff3674334c233bde66e7ba65bbf/pywin32_ctypes-0.2.3-py3-none-any.whl",
+        "source":  "https://pypi.org/pypi/pywin32-ctypes/0.2.3/json",
+        "sha256":  "8a1513379d709975552d202d942d9837758905c8d01eb82b8bcc30918929e7b8",
+        "bytes":  30756
+    },
+    {
+        "path":  "wheels-common/pip-25.3-py3-none-any.whl",
+        "url":  "https://files.pythonhosted.org/packages/44/3c/d717024885424591d5376220b5e836c2d5293ce2011523c9de23ff7bf068/pip-25.3-py3-none-any.whl",
+        "source":  "https://pypi.org/pypi/pip/25.3/json",
+        "sha256":  "9655943313a94722b7774661c21049070f6bbb0a1516bf02f7c8d5d9201514cd",
+        "bytes":  1778622
+    }
+]

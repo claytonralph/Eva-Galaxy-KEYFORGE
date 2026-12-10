@@ -1,0 +1,163 @@
+[
+  {
+    "file": "libX11.so.6",
+    "host_package": "libx11-6",
+    "host_version": "2:1.8.12-1",
+    "host_binary_sha256_match": true,
+    "notice": "libx11-6-copyright.txt"
+  },
+  {
+    "file": "libXau.so.6",
+    "host_package": "libxau6",
+    "host_version": "1:1.0.11-1",
+    "host_binary_sha256_match": true,
+    "notice": "libxau6-copyright.txt"
+  },
+  {
+    "file": "libXdmcp.so.6",
+    "host_package": "libxdmcp6",
+    "host_version": "1:1.1.5-1",
+    "host_binary_sha256_match": true,
+    "notice": "libxdmcp6-copyright.txt"
+  },
+  {
+    "file": "libXext.so.6",
+    "host_package": "libxext6",
+    "host_version": "2:1.3.4-1+b3",
+    "host_binary_sha256_match": true,
+    "notice": "libxext6-copyright.txt"
+  },
+  {
+    "file": "libXft.so.2",
+    "host_package": "libxft2",
+    "host_version": "2.3.6-1+b4",
+    "host_binary_sha256_match": true,
+    "notice": "libxft2-copyright.txt"
+  },
+  {
+    "file": "libXrender.so.1",
+    "host_package": "libxrender1",
+    "host_version": "1:0.9.12-1",
+    "host_binary_sha256_match": true,
+    "notice": "libxrender1-copyright.txt"
+  },
+  {
+    "file": "libXss.so.1",
+    "host_package": "libxss1",
+    "host_version": "1:1.2.3-1+b3",
+    "host_binary_sha256_match": true,
+    "notice": "libxss1-copyright.txt"
+  },
+  {
+    "file": "libbrotlicommon.so.1",
+    "host_package": "libbrotli1",
+    "host_version": "1.1.0-2+b7",
+    "host_binary_sha256_match": true,
+    "notice": "libbrotli1-copyright.txt"
+  },
+  {
+    "file": "libbrotlidec.so.1",
+    "host_package": "libbrotli1",
+    "host_version": "1.1.0-2+b7",
+    "host_binary_sha256_match": true,
+    "notice": "libbrotli1-copyright.txt"
+  },
+  {
+    "file": "libbz2.so.1.0",
+    "host_package": "libbz2-1.0",
+    "host_version": "1.0.8-6",
+    "host_binary_sha256_match": true,
+    "notice": "libbz2-1.0-copyright.txt"
+  },
+  {
+    "file": "libcrypto.so.3",
+    "host_package": "libssl3t64",
+    "host_version": "3.5.7-1~deb13u2",
+    "host_binary_sha256_match": true,
+    "notice": "libssl3t64-copyright.txt"
+  },
+  {
+    "file": "libexpat.so.1",
+    "host_package": "libexpat1",
+    "host_version": "2.8.3-1~deb13u1",
+    "host_binary_sha256_match": true,
+    "notice": "libexpat1-copyright.txt"
+  },
+  {
+    "file": "libffi.so.8",
+    "host_package": "libffi8",
+    "host_version": "3.4.8-2",
+    "host_binary_sha256_match": true,
+    "notice": "libffi8-copyright.txt"
+  },
+  {
+    "file": "libfontconfig.so.1",
+    "host_package": "libfontconfig1",
+    "host_version": "2.15.0-2.3",
+    "host_binary_sha256_match": true,
+    "notice": "libfontconfig1-copyright.txt"
+  },
+  {
+    "file": "libfreetype.so.6",
+    "host_package": "libfreetype6",
+    "host_version": "2.13.3+dfsg-1",
+    "host_binary_sha256_match": true,
+    "notice": "libfreetype6-copyright.txt"
+  },
+  {
+    "file": "liblzma.so.5",
+    "host_package": "liblzma5",
+    "host_version": "5.8.1-1+deb13u1",
+    "host_binary_sha256_match": true,
+    "notice": "liblzma5-copyright.txt"
+  },
+  {
+    "file": "libpng16.so.16",
+    "host_package": "libpng16-16t64",
+    "host_version": "1.6.48-1+deb13u5",
+    "host_binary_sha256_match": true,
+    "notice": "libpng16-16t64-copyright.txt"
+  },
+  {
+    "file": "libpython3.13.so.1.0",
+    "host_package": "libpython3.13",
+    "host_version": "3.13.5-2+deb13u4",
+    "host_binary_sha256_match": true,
+    "notice": "libpython3.13-copyright.txt"
+  },
+  {
+    "file": "libssl.so.3",
+    "host_package": "libssl3t64",
+    "host_version": "3.5.7-1~deb13u2",
+    "host_binary_sha256_match": true,
+    "notice": "libssl3t64-copyright.txt"
+  },
+  {
+    "file": "libtcl8.6.so",
+    "host_package": "libtcl8.6",
+    "host_version": "8.6.16+dfsg-1",
+    "host_binary_sha256_match": true,
+    "notice": "libtcl8.6-copyright.txt"
+  },
+  {
+    "file": "libtk8.6.so",
+    "host_package": "libtk8.6",
+    "host_version": "8.6.16-1",
+    "host_binary_sha256_match": true,
+    "notice": "libtk8.6-copyright.txt"
+  },
+  {
+    "file": "libz.so.1",
+    "host_package": "zlib1g",
+    "host_version": "1:1.3.dfsg+really1.3.1-1+b1",
+    "host_binary_sha256_match": true,
+    "notice": "zlib1g-copyright.txt"
+  },
+  {
+    "file": "libzstd.so.1",
+    "host_package": "libzstd1",
+    "host_version": "1.5.7+dfsg-1",
+    "host_binary_sha256_match": true,
+    "notice": "libzstd1-copyright.txt"
+  }
+]

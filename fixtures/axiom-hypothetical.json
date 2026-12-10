@@ -1,0 +1,25 @@
+{
+  "schema": "keyforge-axiom-model-v2",
+  "bits": 256,
+  "h2": "512",
+  "hmin": "512",
+  "log_bad_event": "-300",
+  "delta2": "20",
+  "delta_min": "25",
+  "claims": {
+    "joint_entropy": "hypothetical",
+    "independent_uniform_seeds": "hypothetical",
+    "bad_event": "hypothetical",
+    "min_entropy": "hypothetical",
+    "integrity_model": "hypothetical",
+    "ideal_attacker_game": "hypothetical",
+    "ideal_double_run_game": "hypothetical",
+    "reference_scope": "hypothetical"
+  },
+  "log_ideal_attacker": "-80",
+  "log_ideal_double_run": "-80",
+  "log_ideal_integrity": "-80",
+  "reference_scope": "distinct-hypothetical",
+  "extraction_reference": "hypothetical-extraction-state",
+  "integrity_reference": "hypothetical-integrity-state"
+}

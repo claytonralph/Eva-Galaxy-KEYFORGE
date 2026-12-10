@@ -1,0 +1,11 @@
+{
+  "linux_engine": "db2c0fe1768ede0cda5e4142473af1f0763a16ee8f75aca9a273705702ebb364",
+  "linux_gui": "2e4d53c8704f36952f8820fc1de513e5d8efec5ae15370852a53199a124c556d",
+  "linux_payload_manifest": "892fc3180c08ed253bfde30ccc1480ca0cc25247b480f06d82d89ee832b85c9b",
+  "linux_python_wheel": "950f84b50be82968ed26db690ff520e5dc0e9b87f1113c4bf9a6d1a60cab5f8b",
+  "windows_engine": "cfa8816d923718c2cd840b088640dbaf15c62c0123dcfc1d6deb7b6f749c3d4a",
+  "windows_gui": "e1404cb2712a3de27386088a9594205e4f34911022ab88af4404eea82018de13",
+  "windows_installer": "47f79a946f26ccc7ffd15db90f43425b513e041df8e541486ef365facf46964b",
+  "windows_payload_manifest": "66ffece14a9545bc2c4962c41085ec66d5b113a2c382fce811478ddfface8139",
+  "windows_python_wheel": "16866b926bd538785e277541fa6f0b39d3c6fdd5ba3d9f4d67ae31e3cda6de95"
+}

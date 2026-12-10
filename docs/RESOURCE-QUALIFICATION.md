@@ -1,0 +1,6 @@
+# Historical resource campaign (previous OS-only executable identities)
+
+The new CPU Hybrid desktop and engine must receive fresh hard aggregate qualification. The figures below do not qualify this candidate.
+
+# Resource qualification
+Linux engine: 148/148 bounded CLI cases; seven fuzz smoke targets, 314,814 executions; 85/85 native kernel-enforced CLI cases under 512 MiB, zero swap, 64 tasks. Windows engine: 81/81 native Job Object cases under 512 MiB, eight active processes. Final branded Windows GUI: 4/4 sequential Job Object workflows, peak 129,105,920 bytes (123.12 MiB), 16 active process cap, zero active after drain. Final branded Linux GUI: 4/4 concurrent cgroup workflows, 512 MiB, zero swap, 64 tasks; peak 158,511,104 bytes (151.17 MiB), peak 52 tasks, zero unexpected OOM/limit events, two baseline tasks after drain, deliberate exhaustion control killed (137). Exact 1,051/446 payload hashes verified. Private native runs 48536902064 and 48537166398. Limits are imposed by the OS during qualification, not by the product; operators are responsible for external resource controls. Bounded tests do not demonstrate universal memory safety or absence of leaks. Gate-owner G4 disposition still required.
