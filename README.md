@@ -1,99 +1,191 @@
 # EVA-GALAXY KEYFORGE 1.0
 
-<img src="keyforge-icon.png" alt="KEYFORGE application icon" width="96" align="right">
+<p align="center">
+  <img src="docs/media/keyforge-banner.svg" alt="EVA-GALAXY KEYFORGE 1.0 | Cryptographic randomness, mathematical extraction and entropy engineering" width="100%">
+</p>
 
-**VTM Labs | Experimental prototype**
+<p align="center">
+  <img src="keyforge-icon.png" alt="KEYFORGE application icon" width="68">
+</p>
 
-[![Licence: Apache 2.0](https://img.shields.io/badge/Licence-Apache%202.0-blue.svg)](LICENSE) [![Version: 1.0](https://img.shields.io/badge/Version-1.0%20Experimental-blue.svg)](https://github.com/claytonralph/Eva-Galaxy-KEYFORGE/releases) [![VTM Labs](https://img.shields.io/badge/VTM-Labs-172b48.svg)](https://vtmlabs.top/)
+<p align="center">
+  <a href="https://github.com/claytonralph/Eva-Galaxy-KEYFORGE/releases/tag/v1.0.0-experimental"><img src="https://img.shields.io/badge/Release-1.0%20Experimental-167d92?style=flat-square" alt="1.0 Experimental"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Licence-Apache%202.0-3b5877?style=flat-square" alt="Apache 2.0"></a>
+  <a href="https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-KEYFORGE/sdk/go/keyforge"><img src="https://pkg.go.dev/badge/github.com/claytonralph/Eva-Galaxy-KEYFORGE/sdk/go/keyforge.svg" alt="Go reference"></a>
+  <a href="https://pypi.org/project/eva-genesis-keyforge/1.0.0rc2/"><img src="https://img.shields.io/pypi/v/eva-genesis-keyforge?label=PyPI&amp;style=flat-square" alt="PyPI version"></a>
+  <a href="docs/EVA-GALAXY-KEYFORGE-1.0-White-Paper%20FINAL.pdf"><img src="https://img.shields.io/badge/White%20paper-PDF-167d92?style=flat-square" alt="White paper PDF"></a>
+</p>
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/claytonralph/Eva-Galaxy-KEYFORGE/sdk/go/keyforge.svg)](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-KEYFORGE/sdk/go/keyforge) [![PyPI](https://img.shields.io/pypi/v/eva-genesis-keyforge?label=PyPI)](https://pypi.org/project/eva-genesis-keyforge/1.0.0rc2/)
+<p align="center">
+  <a href="#downloads">Downloads</a> · <a href="#technology">Technology</a> · <a href="#desktop-application">Desktop</a> · <a href="#developer-sdk">SDK</a> · <a href="#scientific-publication">Research</a> · <a href="#support-vtm-labs">Support</a>
+</p>
 
-[Downloads](https://github.com/claytonralph/Eva-Galaxy-KEYFORGE/releases/tag/v1.0.0-experimental) · [Go SDK](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-KEYFORGE/sdk/go/keyforge) · [Python SDK](https://pypi.org/project/eva-genesis-keyforge/1.0.0rc2/) · [White paper](docs/EVA-GALAXY-KEYFORGE-1.0-White-Paper%20FINAL.pdf) · [User guide](USER-GUIDE.md) · [SDK](SDK-START-HERE.md) · [Security](SECURITY.md) · [EVA-GALAXY](https://github.com/claytonralph/Eva-Galaxy) · [Support VTM Labs](#support-vtm-labs)
+**KEYFORGE is an open-source platform for cryptographic randomness, mathematical extraction and entropy engineering.** It brings operating-system random generation, CPU-assisted generation, statistical diagnostics and computational resource models together in a single local software suite.
 
-KEYFORGE creates local binary files using Standard (OS CSPRNG) or CPU Hybrid (OS plus RDSEED or RDRAND). The desktop includes source diagnostics, batch monitoring, joint extraction and AXIOM resource calculations using built-in public samples.
+Developed by **Dr. Ralph Clayton | [VTM Labs](https://vtmlabs.top/)**.
 
-## Scientific white paper
+## Downloads
 
-[![White paper](https://img.shields.io/badge/White%20paper-PDF-167d92.svg)](docs/EVA-GALAXY-KEYFORGE-1.0-White-Paper%20FINAL.pdf)
+<p align="center">
+  <a href="https://github.com/claytonralph/Eva-Galaxy-KEYFORGE/releases/download/v1.0.0-experimental/KEYFORGE-1.0-CPU-Hybrid-Windows-x64.zip"><img src="https://img.shields.io/badge/Download-Windows%20x64-167d92?style=for-the-badge" alt="Download Windows x64"></a>
+  <a href="https://github.com/claytonralph/Eva-Galaxy-KEYFORGE/releases/download/v1.0.0-experimental/KEYFORGE-1.0-CPU-Hybrid-Linux-x64.zip"><img src="https://img.shields.io/badge/Download-Linux%20x64-314e70?style=for-the-badge" alt="Download Linux x64"></a>
+</p>
 
-**[EVA-GALAXY KEYFORGE 1.0: Architecture and Scientific Foundations](docs/EVA-GALAXY-KEYFORGE-1.0-White-Paper%20FINAL.pdf)**
+| Package | Availability |
+| --- | --- |
+| Windows x64 | Desktop application, graphical installer and portable launch |
+| Linux x64 | Desktop application; tested on Debian 13 / glibc 2.41 |
+| [Command-line tools](https://github.com/claytonralph/Eva-Galaxy-KEYFORGE/releases/download/v1.0.0-experimental/KEYFORGE-1.0-CPU-Hybrid-CLI-x64.zip) | Native Windows and Linux engines |
+| [Developer kit](https://github.com/claytonralph/Eva-Galaxy-KEYFORGE/releases/download/v1.0.0-experimental/KEYFORGE-1.0-CPU-Hybrid-Developer.zip) | Integration resources and documentation |
+| [Source archive](https://github.com/claytonralph/Eva-Galaxy-KEYFORGE/releases/download/v1.0.0-experimental/KEYFORGE-1.0-CPU-Hybrid-Source.zip) | Public 1.0 release source |
+| [SBOM](https://github.com/claytonralph/Eva-Galaxy-KEYFORGE/releases/download/v1.0.0-experimental/KEYFORGE-1.0-CPU-Hybrid-SBOM.zip) | Dependency inventories and third-party notices |
+| [SHA256 checksums](https://github.com/claytonralph/Eva-Galaxy-KEYFORGE/releases/download/v1.0.0-experimental/SHA256SUMS.txt) | Release archive integrity verification |
 
-Dr. Ralph Clayton, VTM Labs | 10 December 2026 | Version 1.0
-
-The 11-page technical white paper presents the KEYFORGE architecture, operating-system and CPU-assisted randomness, Toeplitz extraction, SENTINEL diagnostics, AXIOM mathematical models, software implementation and engineering evidence. It includes six technical figures and eleven references.
-
-[Read the white paper (PDF)](docs/EVA-GALAXY-KEYFORGE-1.0-White-Paper%20FINAL.pdf) · [Download PDF](https://github.com/claytonralph/Eva-Galaxy-KEYFORGE/raw/main/docs/EVA-GALAXY-KEYFORGE-1.0-White-Paper%20FINAL.pdf)
+[Browse all release assets](https://github.com/claytonralph/Eva-Galaxy-KEYFORGE/releases/tag/v1.0.0-experimental) · [User guide](USER-GUIDE.md)
 
 ## Desktop application
 
-![KEYFORGE 1.0 Generate screen with Standard and CPU Hybrid modes](screenshots/generate.png)
+<p align="center">
+  <a href="screenshots/generate.png"><img src="screenshots/generate.png" alt="KEYFORGE desktop generation interface" width="100%"></a>
+</p>
 
-*Actual KEYFORGE 1.0 Linux desktop application. Processor availability depends on the host.*
+<p align="center"><em>KEYFORGE 1.0 running on Linux. Standard and CPU Hybrid generation in one workflow.</em></p>
 
-| Diagnostics & extraction | AXIOM resource calculations |
+| SENTINEL diagnostics and extraction | AXIOM resource analysis |
 | --- | --- |
-| [![Diagnostics screen](screenshots/diagnostics.png)](screenshots/diagnostics.png) | [![AXIOM screen](screenshots/axiom.png)](screenshots/axiom.png) |
+| [![Diagnostics and extraction](screenshots/diagnostics.png)](screenshots/diagnostics.png) | [![AXIOM analysis](screenshots/axiom.png)](screenshots/axiom.png) |
 
-All three screenshots are genuine captures of the modernised application, using public sample data. No generated keys or private information are displayed.
+### Quick start
 
-## Start
-- Windows x64: extract the whole Windows archive into a private local NTFS directory. Open `INSTALL-KEYFORGE.exe` for the setup dialog, or `keyforge-nexus/keyforge-nexus.exe` for the portable application. The new installer and desktop application have been manually exercised on a physical Windows PC; formal integrated qualification remains outstanding.
-- Linux x64: extract the whole archive and run `./keyforge-nexus/keyforge-nexus` from your graphical desktop. Debian 13 / glibc 2.41 is the tested runtime. Do not run as root.
-- Select Standard or CPU Hybrid, choose 256, 512 or 1024 bits, confirm experimental use and save a new `.bin` file. CPU Hybrid is enabled only when supported by your processor. An existing file will never be overwritten.
+**Windows:** Extract the complete archive into a private local NTFS directory. Open `INSTALL-KEYFORGE.exe` or launch the portable `keyforge-nexus/keyforge-nexus.exe`.
 
-External USB/serial RNG acquisition is deferred to 1.2 and rejected by the 1.0 engine and SDKs. The processor instructions do not establish independent entropy from the OS CSPRNG. File size is not a security-strength claim. See [security scope](SECURITY.md).
+**Linux:** Extract the complete archive and run `./keyforge-nexus/keyforge-nexus` from a graphical desktop as a regular user.
 
-## Developer resources
-[User guide](USER-GUIDE.md) | [SDK](SDK-START-HERE.md) | [Build](docs/BUILD.md) | [Qualification](docs/QUALIFICATION.md)
+Select Standard or CPU Hybrid, choose the binary output length, acknowledge the experimental scope and save to a new file. CPU instruction availability depends on the host processor.
 
-The KEYFORGE SDKs are available through the official Go and Python package registries.
+## Technology
 
-| Distribution | Published version | Link |
+<p align="center">
+  <img src="docs/media/keyforge-architecture.svg" alt="Separate Standard and CPU Hybrid generation paths, protected file publication, and scientific analysis tools" width="100%">
+</p>
+
+| Capability | Function |
+| --- | --- |
+| **Standard** | Operating-system cryptographic random generation |
+| **CPU Hybrid** | RDSEED or RDRAND acquisition, sample checks, joint extraction and fresh OS masking |
+| **SENTINEL** | Statistical diagnostics, batch monitoring and source fault detection |
+| **Toeplitz extraction** | Universal hashing and joint-source extraction tools |
+| **AXIOM** | Mathematical modelling and conditional computational resource estimates |
+| **Protected output** | Exclusive new-file publication with overwrite prevention |
+
+### Generation modes
+
+| | Standard | CPU Hybrid |
 | --- | --- | --- |
-| Desktop and CLI | 1.0 Experimental | [GitHub releases](https://github.com/claytonralph/Eva-Galaxy-KEYFORGE/releases/tag/v1.0.0-experimental) |
-| Go SDK | `v1.0.0-experimental` | [Go package documentation](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-KEYFORGE/sdk/go/keyforge) |
-| Python SDK | `1.0.0rc2` | [PyPI package](https://pypi.org/project/eva-genesis-keyforge/1.0.0rc2/) |
+| OS CSPRNG | Yes | Yes |
+| Processor randomness | Not required | RDSEED or RDRAND |
+| Output length | 256 / 512 / 1024 bits | 256 / 512 / 1024 bits |
+| CPU capability detection | Not required | Automatic |
+| Supplemental sample diagnostics and extraction | Not required | Integrated |
 
-### Go SDK
+The OS CSPRNG is the randomness foundation in both modes. CPU Hybrid does not establish additional independent entropy credit.
 
-Go 1.26.11 or newer. Run in your Go module:
+## Developer SDK
+
+Integrate KEYFORGE into Go and Python projects, or use the native command-line engine.
+
+| Distribution | Version | Documentation |
+| --- | --- | --- |
+| Go SDK | `v1.0.0-experimental` | [Go Packages](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-KEYFORGE/sdk/go/keyforge) |
+| Python SDK | `1.0.0rc2` | [PyPI](https://pypi.org/project/eva-genesis-keyforge/1.0.0rc2/) |
+| Native CLI | 1.0 Experimental | [Release downloads](https://github.com/claytonralph/Eva-Galaxy-KEYFORGE/releases/tag/v1.0.0-experimental) |
+
+### Go
+
+Go 1.26.11 or newer; standard library only.
 
 ```sh
 go get github.com/claytonralph/Eva-Galaxy-KEYFORGE/sdk/go/keyforge@v1.0.0-experimental
 ```
 
-### Python SDK
+```go
+package main
 
-CPython 3.13; Windows x64 and Linux x64 (glibc 2.41 or newer).
+import (
+    "fmt"
+    "github.com/claytonralph/Eva-Galaxy-KEYFORGE/sdk/go/keyforge"
+)
+
+func main() {
+    fmt.Println(keyforge.CPUCapabilities())
+}
+```
+
+### Python
+
+CPython 3.13; Windows and Linux x64. Linux tested with glibc 2.41.
 
 ```sh
 python -m pip install --pre eva-genesis-keyforge==1.0.0rc2
 ```
 
-The root engine handshake remains `0.12.0-experimental`.
+```python
+from eva_genesis_keyforge import Keyforge
 
-Apache 2.0 first-party licensing was approved by the owner. Third-party terms remain applicable. This CPU Hybrid integration candidate is not the earlier reviewed OS-only release; its exact new binaries still require native qualification and independent confirmation. No production keys or real secrets.
+keyforge = Keyforge()
+print(keyforge.cpu_capabilities())
+```
 
-## EVA-GALAXY research ecosystem
+[SDK quick start](SDK-START-HERE.md) · [API reference](SDK-API-1.0.md) · [Build instructions](docs/BUILD.md) · [Go source](sdk/go)
 
-KEYFORGE is part of the VTM Labs EVA-GALAXY research ecosystem. It focuses on local key-file generation and extraction tooling, distinct from the Flying Key (FK-1) secure-channel architecture.
+## Scientific publication
 
-- [EVA-GALAXY: Flying Key (FK-1) official repository](https://github.com/claytonralph/Eva-Galaxy)
-- [FK-1 developer SDK](https://github.com/claytonralph/Eva-Galaxy-FK01)
-- [FK-1 Python package on PyPI](https://pypi.org/project/eva-fk1/)
-- [FK-1 Go library](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-FK01/fk1)
-- [EVA-GALAXY FK-1 technical white paper](https://zenodo.org/records/24844622)
-- [EVA-GALAXY consolidated scientific research](https://zenodo.org/records/24853925)
+**[EVA-GALAXY KEYFORGE 1.0: Architecture and Scientific Foundations](docs/EVA-GALAXY-KEYFORGE-1.0-White-Paper%20FINAL.pdf)**
 
-The linked publications describe FK-1 research, not an independent security assessment or certification of KEYFORGE.
+Dr. Ralph Clayton, VTM Labs | 10 December 2026
+
+The technical white paper presents the scientific architecture of KEYFORGE, including cryptographic randomness, min-entropy, Toeplitz universal hashing, statistical diagnostics, conditional AXIOM resource models, software implementation and engineering evidence.
+
+| Publication details | |
+| --- | --- |
+| Edition | 1.0, final proofread |
+| Length | 11 pages |
+| Illustrations | 6 technical figures |
+| References | 11 scientific and technical sources |
+
+[Read the white paper](docs/EVA-GALAXY-KEYFORGE-1.0-White-Paper%20FINAL.pdf) · [Download PDF](https://github.com/claytonralph/Eva-Galaxy-KEYFORGE/raw/main/docs/EVA-GALAXY-KEYFORGE-1.0-White-Paper%20FINAL.pdf)
+
+**Suggested citation**
+
+Clayton, R. (2026). *EVA-GALAXY KEYFORGE 1.0: Architecture and Scientific Foundations.* VTM Labs. Technical white paper.
+
+## Research and development
+
+| Version | Direction |
+| --- | --- |
+| **1.0** | Standard and CPU Hybrid generation; desktop applications, CLI, SDKs and scientific tools |
+| **1.2** | Planned external hardware RNG integration and continued entropy-source research |
+
+For the experimental usage scope, validation evidence and responsible disclosure, see [SECURITY.md](SECURITY.md) and [qualification documentation](docs/QUALIFICATION.md). Version 1.0 is intended for disposable evaluation material, not production secrets.
+
+## EVA-GALAXY ecosystem
+
+KEYFORGE is part of the VTM Labs EVA-GALAXY research programme. Its local randomness and extraction architecture is distinct from the Flying Key (FK-1) secure-channel technology.
+
+| Resource | Link |
+| --- | --- |
+| EVA-GALAXY / Flying Key | [Main project](https://github.com/claytonralph/Eva-Galaxy) |
+| FK-1 developer SDK | [Source](https://github.com/claytonralph/Eva-Galaxy-FK01) · [Go](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-FK01/fk1) · [Python](https://pypi.org/project/eva-fk1/) |
+| FK-1 technical white paper | [Zenodo](https://zenodo.org/records/24844622) |
+| EVA-GALAXY consolidated research | [Zenodo](https://zenodo.org/records/24853925) |
+
+## Licence
+
+Apache License 2.0. See [LICENSE](LICENSE), [NOTICE](NOTICE) and [third-party notices](third-party-notices).
 
 ## Support VTM Labs
 
-If you believe in open-source software and equal access to technology for everyone, consider donating to VTM Labs.
-
-Your donation will go directly towards cutting-edge research and the acquisition of laboratory hardware, helping us develop, test and improve open-source technology for the benefit of everyone.
-
-### Cryptocurrency donations
+Support independent scientific research, open-source development and laboratory hardware acquisition.
 
 | Cryptocurrency | Donation address |
 | --- | --- |
@@ -101,8 +193,9 @@ Your donation will go directly towards cutting-edge research and the acquisition
 | Bitcoin (BTC) | `bc1qtwyqjs53ea3hfhnwer49zag5w6wnqezf3rljxp` |
 | Litecoin (LTC) | `ltc1qhsjqh3lt6uvg6h7upx959rkml070yk7ul99f9m` |
 
-Please use the corresponding native cryptocurrency network and verify the address before sending. Donations are entirely voluntary.
+Use the corresponding native cryptocurrency network and verify the address before sending. Contributions are voluntary.
 
-[Visit VTM Labs](https://vtmlabs.top/)
-
-**EVA-GALAXY KEYFORGE | VTM Labs**
+<p align="center">
+  <a href="https://vtmlabs.top/"><b>VTM Labs</b></a> · <a href="https://github.com/claytonralph/Eva-Galaxy-KEYFORGE">KEYFORGE</a> · <a href="https://github.com/claytonralph/Eva-Galaxy-KEYFORGE/releases/tag/v1.0.0-experimental">Releases</a><br>
+  © 2026 Ralph Clayton
+</p>
