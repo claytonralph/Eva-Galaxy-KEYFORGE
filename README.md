@@ -8,9 +8,21 @@
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/claytonralph/Eva-Galaxy-KEYFORGE/sdk/go/keyforge.svg)](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-KEYFORGE/sdk/go/keyforge) [![PyPI](https://img.shields.io/pypi/v/eva-genesis-keyforge?label=PyPI)](https://pypi.org/project/eva-genesis-keyforge/1.0.0rc2/)
 
-[Downloads](https://github.com/claytonralph/Eva-Galaxy-KEYFORGE/releases/tag/v1.0.0-experimental) · [Go SDK](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-KEYFORGE/sdk/go/keyforge) · [Python SDK](https://pypi.org/project/eva-genesis-keyforge/1.0.0rc2/) · [User guide](USER-GUIDE.md) · [SDK](SDK-START-HERE.md) · [Security](SECURITY.md) · [EVA-GALAXY](https://github.com/claytonralph/Eva-Galaxy) · [Support VTM Labs](#support-vtm-labs)
+[Downloads](https://github.com/claytonralph/Eva-Galaxy-KEYFORGE/releases/tag/v1.0.0-experimental) · [Go SDK](https://pkg.go.dev/github.com/claytonralph/Eva-Galaxy-KEYFORGE/sdk/go/keyforge) · [Python SDK](https://pypi.org/project/eva-genesis-keyforge/1.0.0rc2/) · [White paper](docs/EVA-GALAXY-KEYFORGE-1.0-White-Paper%20FINAL.pdf) · [User guide](USER-GUIDE.md) · [SDK](SDK-START-HERE.md) · [Security](SECURITY.md) · [EVA-GALAXY](https://github.com/claytonralph/Eva-Galaxy) · [Support VTM Labs](#support-vtm-labs)
 
 KEYFORGE creates local binary files using Standard (OS CSPRNG) or CPU Hybrid (OS plus RDSEED or RDRAND). The desktop includes source diagnostics, batch monitoring, joint extraction and AXIOM resource calculations using built-in public samples.
+
+## Scientific white paper
+
+[![White paper](https://img.shields.io/badge/White%20paper-PDF-167d92.svg)](docs/EVA-GALAXY-KEYFORGE-1.0-White-Paper%20FINAL.pdf)
+
+**[EVA-GALAXY KEYFORGE 1.0: Architecture and Scientific Foundations](docs/EVA-GALAXY-KEYFORGE-1.0-White-Paper%20FINAL.pdf)**
+
+Dr. Ralph Clayton, VTM Labs | 10 December 2026 | Version 1.0
+
+The 11-page technical white paper presents the KEYFORGE architecture, operating-system and CPU-assisted randomness, Toeplitz extraction, SENTINEL diagnostics, AXIOM mathematical models, software implementation and engineering evidence. It includes six technical figures and eleven references.
+
+[Read the white paper (PDF)](docs/EVA-GALAXY-KEYFORGE-1.0-White-Paper%20FINAL.pdf) · [Download PDF](https://github.com/claytonralph/Eva-Galaxy-KEYFORGE/raw/main/docs/EVA-GALAXY-KEYFORGE-1.0-White-Paper%20FINAL.pdf)
 
 ## Desktop application
 
