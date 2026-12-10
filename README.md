@@ -179,6 +179,16 @@ KEYFORGE is part of the VTM Labs EVA-GALAXY research programme. Its local random
 | FK-1 technical white paper | [Zenodo](https://zenodo.org/records/24844622) |
 | EVA-GALAXY consolidated research | [Zenodo](https://zenodo.org/records/24853925) |
 
+## Release ecosystem and engineering evidence
+
+<p align="center"><img src="docs/media/keyforge-ecosystem.svg" alt="KEYFORGE ecosystem: desktop applications, CLI, SDKs, scientific white paper and distribution channels" width="100%"></p>
+
+<p align="center"><img src="docs/media/keyforge-validation.svg" alt="Engineering test campaigns: 179 Go engine events, 176 Go SDK events, 21 Python client tests, 29 Linux installed SDK tests, and 9 of 9 earlier Windows CPU cases" width="100%"></p>
+
+*Recorded engineering results are described in the [white paper](docs/EVA-GALAXY-KEYFORGE-1.0-White-Paper%20FINAL.pdf) and [qualification documentation](docs/QUALIFICATION.md). The physical Windows CPU campaign used an earlier engine build.*
+
+<p align="center"><img src="docs/media/keyforge-roadmap.svg" alt="KEYFORGE 1.0 Experimental release and planned 1.2 hardware RNG integration" width="100%"></p>
+
 ## Licence
 
 Apache License 2.0. See [LICENSE](LICENSE), [NOTICE](NOTICE) and [third-party notices](third-party-notices).
